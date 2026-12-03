@@ -1,16 +1,16 @@
 {
   "schema": 2,
   "channel": "stable",
-  "version": "0.9.5",
-  "released": "2026-11-25",
+  "version": "0.9.6",
+  "released": "2026-12-04",
   "device": "trimui-brick",
-  "summary": "TITAN bass synth, ARP, MIDI MAP, one MENU for everything",
+  "summary": "BEATBOX, OZMA PACK, three new demos, copy and paste everywhere",
   "zip": {
-    "name": "OZMA-0.9.5.zip",
-    "url": "https://github.com/Manticorees/OZMA/releases/download/v0.9.5/OZMA-0.9.5.zip",
-    "size": 15147465,
-    "sha256": "ae3faa1bdd4e723632fde7b12ef60ada32e84ec4e56cc90fa6da7de8d4d50dc8"
+    "name": "OZMA-0.9.6.zip",
+    "url": "https://github.com/Manticorees/OZMA/releases/download/v0.9.6/OZMA-0.9.6.zip",
+    "size": 62123830,
+    "sha256": "d131b49ac375b6a733fda57acb42f27fbf8b1d426f4a92202c3749577ca290f7"
   },
-  "notes": "https://github.com/Manticorees/OZMA/releases/tag/v0.9.5",
+  "notes": "https://github.com/Manticorees/OZMA/releases/tag/v0.9.6",
   "page": "https://orumet.itch.io/ozma"
 }

@@ -5,6 +5,30 @@ Each release is on the [OZMA page on itch.io](https://orumet.itch.io/ozma) and o
 page here, as `OZMA-<version>.zip` with its `.sha256`
 (from 0.9 also `OZMA-<version>-knulli-experimental.zip` for Knulli).
 
+## 0.9.6 (2026-12-04): BEATBOX, OZMA PACK, three new demos, copy and paste everywhere, pitch bend, Wi-Fi update everywhere
+
+- **BEATBOX, a new instrument.** INSTR > TYPE > BEATBOX: record a mouth beat with the mic, KEEP it, and the dials
+  (BOOM, CRACK, FIZZ, BONK, CONTOUR, MATTER) turn it into drums. IS / LIKE IT name the hits, up to 4 layers,
+  TO CLIP, CHOPS TO SAMPLER, HIT TO SAMPLER.
+- **OZMA PACK**, a sample pack made for OZMA, and three new demos made only from it and TITAN: STATIC PULSE,
+  SOFT MACHINE, SLOW TAPE (they replace DEEP FIELD, REDSHIFT, ION DRIVE in a fresh install; an update deletes no demo).
+- **Copy and paste everywhere:** MOTION lanes, SONG > ROW > PASTE SAME CLIPS, ARRANGE parts, MIXER / EFFECTS / MODS,
+  QUICK MIX > COPY B TO A; CLIP and LIST share one clipboard; R1+A on CLIP merges.
+- **MIDI keyboards:** pitch bend and mod wheel with no setup (TITAN too, and out on MIDI OUT tracks); two-port
+  controllers such as Launchpad Mini MK3 play; drum pads 36-51 play CHOP slices.
+- **LATENCY** AUTO (the old SAFE), LOW, 10 / 20 / 40 / 80 MS. **AUTOSTART** on NextUI, MinUI, Knulli (off by default).
+- **UPDATE** installs over Wi-Fi on every system OZMA knows (MinUI: off). On systems other than spruce and the stock
+  TrimUI OS, install 0.9.6 by hand once.
+- Fixes: CHOP slice order and 0.9.5 chopped songs, WARP BEATS CPU on 88.2/96 kHz, REC ARM in noisy rooms, CPU meters
+  0-100 % (GAPS), Knulli clicks / USB / mic, muOS buttons, POWER hold on NextUI / MinUI / Anbernic stock.
+- Every 0.9.5 song opens. Your songs, samples and settings stay.
+
+`OZMA-0.9.6.zip` sha256: `d131b49ac375b6a733fda57acb42f27fbf8b1d426f4a92202c3749577ca290f7`
+`OZMA-0.9.6-usb-gpl-source.zip` sha256: `4cef5eae87e6b559fc85458bb4e5342b7541244f56c81db7f47acbd9dbe5a887`
+`OZMA-0.9.6-knulli.zip` sha256: `533fbf5a44ebdfcdeb08b027f1b4f7b3577a9ef571e2299b98acb0a0d65e1e66`
+`OZMA-0.9.6-muos.muxapp` sha256: `2ce40e3b56d49275b255c12b89fd0e6f49ba48d85d47b1d472ee5ebaa5a681d9`
+`OZMA-0.9.6-ports.zip` sha256: `8d69bbb965e6be430991e3a44edc52e08262361c6e6feb209c41781a2fce4eeb`
+
 ## 0.9.5 (2026-11-25): TITAN bass synth, ARP, MIDI MAP, one MENU for everything
 
 - **TITAN, a new bass synth.** INSTR > TYPE > TITAN: 300 factory sounds on 8 shelves, four dials (TONE, TIME, MOVE,
