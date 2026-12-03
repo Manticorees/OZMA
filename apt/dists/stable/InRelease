@@ -1,0 +1,24 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA256
+
+Origin: ORUMET
+Label: ORUMET sndStation Packages
+Suite: stable
+Codename: stable
+Architectures: arm64
+Components: main
+Description: ORUMET APT repository for sndStation
+Date: Thu, 03 Dec 2026 16:10:08 +0000
+MD5Sum:
+ 6a6d697db0c6db5fcc3f6c8afe81a15a              761 main/binary-arm64/Packages
+ 4a9f571e78218a677f634a49a45c11c3              524 main/binary-arm64/Packages.gz
+SHA256:
+ 652acd3a7977a1ba76c9bcb0cc00cfa8059dc292a412a4fc3fefdc98a37ecaed              761 main/binary-arm64/Packages
+ 6e1c31e9acf1d17149e770ef9dc4594df2104c3ed29a52ec68c615c36bb68c46              524 main/binary-arm64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYIAB0WIQSB8AZ4pncOJWaeeY3w342gillYmgUCaxGY8AAKCRDw342gillY
+mjEzAQCJwvUIIGDppwi3K90lbVH5S6eekz2LmXsTvG1QQuHTEgD9GmgWmwMcLZNI
+FjG048hTf6iwDNWCFc28WBS99Vh0CAY=
+=JX9C
+-----END PGP SIGNATURE-----
