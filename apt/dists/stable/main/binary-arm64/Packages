@@ -17,3 +17,23 @@ Size: 52461072
 MD5sum: 47a0b759f77aca298c9553c397835d90
 SHA1: 0cddad64cd62b44071e642a5e753eaf4660667fd
 SHA256: a7f667a64f6b90a87de28583fd520b3a5f231871dd490d209f96f3d63ab41ce9
+
+Package: orumet-ozma
+Version: 0.9.7-1
+Architecture: arm64
+Maintainer: Manticores <orumet.studio@gmail.com>
+Installed-Size: 80608
+Depends: libc6 (>= 2.36), libsdl2-2.0-0 (>= 2.26), libasound2t64 | libasound2
+Section: sound
+Priority: optional
+Homepage: https://orumet.com/
+Sndstation-Kind: app
+Description: OZMA music tracker and groovebox
+ An eight-track tracker and groovebox for handhelds: synths, sampler,
+ song and clip modes, MIDI in and out. Songs live in ~/OZMA and stay
+ when the package is upgraded or removed.
+Filename: pool/main/o/orumet-ozma/orumet-ozma_0.9.7-1_arm64.deb
+Size: 53219740
+MD5sum: b9214477dc64269c3675772ad74b5a31
+SHA1: a86b0c7acce805c1990c8885281562dbb4de9e09
+SHA256: af972e9a1899a6be7377ceb3fabef28df2ee3caf750c2b0f10c1c78614c0c3f5
