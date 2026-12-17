@@ -1,16 +1,16 @@
 {
   "schema": 2,
   "channel": "stable",
-  "version": "0.9.6",
-  "released": "2026-12-04",
+  "version": "0.9.7",
+  "released": "2026-12-17",
   "device": "trimui-brick",
-  "summary": "BEATBOX, OZMA PACK, three new demos, copy and paste everywhere",
+  "summary": "Drums: DRUM RACK, DRUM SYNTH, a beat maker, DRUM JAM, six drum lessons",
   "zip": {
-    "name": "OZMA-0.9.6.zip",
-    "url": "https://github.com/Manticorees/OZMA/releases/download/v0.9.6/OZMA-0.9.6.zip",
-    "size": 62123830,
-    "sha256": "d131b49ac375b6a733fda57acb42f27fbf8b1d426f4a92202c3749577ca290f7"
+    "name": "OZMA-0.9.7.zip",
+    "url": "https://github.com/Manticorees/OZMA/releases/download/v0.9.7/OZMA-0.9.7.zip",
+    "size": 63295338,
+    "sha256": "b77d2ffa772d59cc4210c3eaf7cde04e668a8811368a1658077ca71fa7c342ea"
   },
-  "notes": "https://github.com/Manticorees/OZMA/releases/tag/v0.9.6",
+  "notes": "https://github.com/Manticorees/OZMA/releases/tag/v0.9.7",
   "page": "https://orumet.itch.io/ozma"
 }

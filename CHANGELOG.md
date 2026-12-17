@@ -3,7 +3,32 @@
 All public OZMA releases are listed here, newest first.
 Each release is on the [OZMA page on itch.io](https://orumet.itch.io/ozma) and on the [Releases](https://github.com/Manticorees/OZMA/releases)
 page here, as `OZMA-<version>.zip` with its `.sha256`
-(from 0.9 also `OZMA-<version>-knulli-experimental.zip` for Knulli).
+(the 0.9.7 Knulli download is `OZMA-0.9.7-knulli.zip`).
+
+## 0.9.7 (2026-12-17): drums. DRUM RACK, DRUM SYNTH, a beat maker, DRUM JAM, six drum lessons, HOLIDAY wallpaper
+
+- **DRUM RACK, a kit of 8 drums on one track.** INSTR > TYPE > DRUM RACK. Each drum is a WAV or a DRUM SYNTH;
+  KIT LOAD (your kits, * FIRST KIT, six synth kits), NEW KIT by style, KIT SAVE, KIT TUNE / DECAY / FX, MATCH LEVEL.
+- **DRUM SYNTH, OZMA's own drum engine:** 16 models from KICK to FM PERC, its own hangar bay, 24 ready sounds,
+  PRINT DRUM turns a synth drum into a sample. Every value works with step locks and MOTION.
+- **Write beats:** the drum CLIP shows 8 lanes; hold A + d-pad for louder, softer, earlier, later; FLAM and 2-4 hits
+  per step, chance, conditions, SWING and FEEL per drum, CHOKE, PUNCH. MAKE A BEAT by style, VARY, DRUM FILL.
+- **Play drums:** DRUM JAM (R1+Y on a rack), hold FN1 for the fill, KICK ON on PERFORM keeps the kick pounding,
+  QUICK MIX opens a rack's drums, CHOP a break into a BREAK KIT.
+- **Six new drum lessons** in MENU > LESSONS > DEEPER (42 lessons now). **HOLIDAY wallpaper**, the new idle screen.
+- **Steadier on every console:** the CPU no longer slows down under a playing song on Knulli (other consoles than
+  the Brick), ROCKNIX, Batocera, AmberELEC and stock Anbernic / Miyoo; muOS set to Performance.
+- Mic in headphones no longer records the music leaking into the jack; USB IN says why it cannot record; consoles
+  without a MENU key reach every action; MIDI mutes silence MIDI OUT; safer autosave, ROLLBACK, demos, lesson
+  bounces and MIDI maps.
+- UPDATE from 0.9.6 over Wi-Fi on every system OZMA knows (MinUI: by hand). Every 0.9.6 song opens and sounds as
+  before. Your songs, samples and settings stay.
+
+`OZMA-0.9.7.zip` sha256: `b77d2ffa772d59cc4210c3eaf7cde04e668a8811368a1658077ca71fa7c342ea`
+`OZMA-0.9.7-usb-gpl-source.zip` sha256: `e7e295430ff1c952a5eada2164d366dc481073e85387b6f8813e34a202976da5`
+`OZMA-0.9.7-knulli.zip` sha256: `e7f703433cf6404359b23abcf5d5b824f7aafddbaa71a5a15173eab53a6496f7`
+`OZMA-0.9.7-muos.muxapp` sha256: `c495d83db535f06b4d120001ae950fc95816db1c4748baca1e479ec76275d1ed`
+`OZMA-0.9.7-ports.zip` sha256: `d0eb4b868a4fa3461028456e950c355c88a71828efaf87761da63c35574c9182`
 
 ## 0.9.6 (2026-12-04): BEATBOX, OZMA PACK, three new demos, copy and paste everywhere, pitch bend, Wi-Fi update everywhere
 

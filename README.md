@@ -2,7 +2,7 @@
 
 <div align="center">
 
-**OZMA is a groovebox and music tracker for handheld consoles.**
+**OZMA is a groovebox for handheld consoles.**
 Write, jam and mix full songs on a handheld: no computer, no cables.
 
 [![Download on itch.io](https://img.shields.io/badge/download-itch.io-fa5c5c?style=for-the-badge&logo=itchdotio&logoColor=white)](https://orumet.itch.io/ozma)
@@ -14,13 +14,11 @@ Write, jam and mix full songs on a handheld: no computer, no cables.
 
 </div>
 
-> **OZMA 0.9.1 is out:** the Wi-Fi update says what is really wrong, the Brick plays into an iPad over USB, MIDI clock
-> is steadier, and OZMA starts on more systems or tells you why. 0.9 brought MORPH, MAKE LOOP, the EFFECTS map with DUCK MATTER and 25 lessons inside the
-> app. It's free; please report anything odd on Discord.
+> **[OZMA 0.9.7 is out](https://github.com/Manticorees/OZMA/releases/tag/v0.9.7).** Build a kit of eight drums on one track with DRUM RACK, design your own sounds with DRUM SYNTH and play them live in DRUM JAM. Six new lessons walk you through it. This update is free.
 
 ## Features
 
-- **8 tracks, tracker workflow.** STEP and LOOP tracks, a LIVE and SONG grid of clips, trig conditions,
+- **8 tracks and a step sequencer.** STEP and LOOP tracks, a LIVE and SONG grid of clips, trig conditions,
   probability, micro timing, retrigs, slides, parameter and sound locks.
 - **Instruments built in.** ATLAS, KEPLER, ORBIT, CLUSTER and LUNA synths, a SAMPLER with slices, warp and
   TO SAMPLER chops, MORPH (any sound becomes a playable instrument, also as a MORPH LOOP), and MIDI OUT.
@@ -34,9 +32,8 @@ Write, jam and mix full songs on a handheld: no computer, no cables.
   computer or iPad, no driver needed.
 - **Update over Wi-Fi.** PROJECT > UPDATE checks, downloads and installs new versions on the Brick. Every download
   is signed and checked first, and your songs stay.
-- **Learn it inside OZMA.** MENU opens 25 short hands-on lessons, basics first, plus 7 DEEPER ones.
-- **Three demo songs and OZMA KIT.** DEEP FIELD (deep house), REDSHIFT (techno) and ION DRIVE (drum and bass), made
-  only with OZMA's own sounds, plus a drum and FX kit you may use in your own music.
+- **Learn it inside OZMA.** Open MENU > LESSONS for 42 hands-on lessons, including six on drums.
+- **Demos and sounds.** Explore the built-in songs and use the sounds from OZMA PACK in your own music.
 
 <table>
 <tr>
@@ -69,15 +66,19 @@ Write, jam and mix full songs on a handheld: no computer, no cables.
 
 ## Quick start
 
-| Brick OS | Status |
+| System | Installation |
 |---|---|
-| spruce | Recommended, fully tested |
+| spruce | Use the standard Brick download |
 | Stock TrimUI OS, CrossMix | Experimental: please tell us how it works |
-| Knulli | Experimental: a separate download, see [Knulli](#knulli-experimental) |
+| Knulli | Use the separate [Knulli](#knulli) download |
 | NextUI / MinUI | Experimental: OZMA shows up in Tools |
-| Other handhelds | Experimental, not tested: see `App/OZMA/other-devices/README.txt` in the zip |
+| muOS | Open `OZMA-0.9.7-muos.muxapp` in Archive Manager from ARCHIVE |
+| ROCKNIX, AmberELEC, ArkOS, dArkOS and other Ports systems | Unzip `OZMA-0.9.7-ports.zip` into the ports folder |
+| sndStation | Install and update OZMA through sndStation |
 
-1. Download `OZMA-<version>.zip` (not the Knulli one) from [itch.io](https://orumet.itch.io/ozma) or [Releases](https://github.com/Manticorees/OZMA/releases).
+For spruce, stock TrimUI OS, CrossMix, NextUI and MinUI
+
+1. Download `OZMA-0.9.7.zip` from [itch.io](https://orumet.itch.io/ozma) or [Releases](https://github.com/Manticorees/OZMA/releases).
 2. Turn the Brick off and put its SD card in your computer.
 3. Unzip the file into the **root** of the card and allow it to merge folders.
    You get `App/OZMA` (the app and your data) and `Apps/OZMA` (the menu entry for the stock OS).
@@ -86,10 +87,9 @@ Write, jam and mix full songs on a handheld: no computer, no cables.
 
 The full guide is the [OZMA manual](https://orumet.com/manual): every screen, every button, every setting.
 
-## Knulli (experimental)
+## Knulli
 
-For a Brick running Knulli, download `OZMA-<version>-knulli-experimental.zip` instead. This build is experimental;
-please tell us how it works.
+For a Brick running Knulli, download `OZMA-0.9.7-knulli.zip` and follow README-KNULLI.txt.
 
 1. Turn the Brick off and put its SD card in your computer (or connect the Brick by USB in MTP mode).
 2. Open the SHARE drive (the one with the `roms` folder) and copy **both** folders from the zip onto it, merging
@@ -98,8 +98,7 @@ please tell us how it works.
 
 Your songs are in `OZMA/data/` on the SHARE drive. Coming from the 0.9 Knulli build (`roms/ports/.data/OZMA`): copy
 the new zip the same way; on its first start OZMA copies your songs, samples and settings over and leaves the old
-folder as it was. On Knulli, install new versions by hand the same way, not with PROJECT > UPDATE. The bottom USB-C sound card mode and the Tonverk USB fix do not run on
-Knulli.
+folder as it was. From 0.9.6 you can also use **PROJECT > UPDATE** on Knulli.
 
 ## Your files
 
@@ -114,15 +113,14 @@ Everything lives in `App/OZMA/data` on the SD card, shared by spruce and the sto
 
 ## Updating
 
-From 0.8.2 on, OZMA updates itself (spruce and the stock OS): turn on Wi-Fi, open **PROJECT > UPDATE**, press CHECK, DOWNLOAD, then hold A on
-INSTALL. Every download is signed and checked before anything changes, your songs, samples and settings stay, and if
-the new version does not start the old one comes back by itself.
+From 0.9.6, turn on Wi-Fi and open **PROJECT > UPDATE**. Choose CHECK, DOWNLOAD, then hold A on INSTALL.
+On MinUI, install by hand. On sndStation, use its own updater.
 
-Coming from 0.8-beta.1, or no Wi-Fi? Unzip the new version over the old one the same way. The zip never contains your
-songs or your own samples, so they stay.
+If you are offline, use the matching package above and merge folders. Back up your data first.
+For muOS, reinstall the 0.9.7 package through Archive Manager to add the separate folder for user samples.
 
 **Check a download (optional):** each release has `OZMA-<version>.zip.sha256`.
-Windows: `certutil -hashfile OZMA-0.9.1.zip SHA256` · macOS / Linux: `shasum -a 256 OZMA-0.9.1.zip`.
+Windows: `certutil -hashfile OZMA-0.9.7.zip SHA256` · macOS / Linux: `shasum -a 256 OZMA-0.9.7.zip`.
 The result must match the `.sha256` file.
 
 ## Help and bug reports
